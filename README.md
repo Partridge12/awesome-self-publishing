@@ -64,6 +64,7 @@ Whether you're writing your first eBook, publishing a paperback on demand, or la
 - [BookFunnel](https://bookfunnel.com/) – Deliver ARCs, grow your newsletter, and promote books.
 - [Booksprout](https://booksprout.co/) – ARC and review management platform.
 - [Goodreads](https://www.goodreads.com/author/program) – Author profile and community engagement.
+- [PostEverywhere](https://posteverywhere.ai/) – Social media scheduling and cross-posting workspace for authors and creators to publish updates across LinkedIn, X, Instagram, TikTok, YouTube, Facebook, Threads, and Pinterest.
 
 ## Distribution & Aggregators
 
